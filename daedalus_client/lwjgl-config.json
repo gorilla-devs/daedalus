@@ -66,9 +66,8 @@
       "equals": "27dcadcba29a1a7127880ca1a77efa9ece866f24 / # 2.9.0 (2013-09-06 12:31:58+00:00)"
     },
     {
-      "match": "7b1e4fe782cecf9d0b3739eb836c2a5075334345",
-      "_comment": "#3.4.1 (2026-07-16 13:59:30 UTC) natives: [] Split: true. 26.3-snapshot-4 variant: adds lwjgl-sdl and drops glfw. Published for every version suggesting 3.4.1 -- glfw is re-added by the 'Add GLFW to LWJGL 3.4.1 for older versions' library patch, so the one group serves both the pre-SDL and SDL shapes.",
-      "equals": "317adbdf3b02845f7240549bb4aaa5fcd1344c49 / # PASS 3.4.1 (2026-07-16 13:59:30+00:00) SDL"
+      "match": "2235a6db4b78e7be12e74656e7ba31a666194401",
+      "_comment": "#3.4.1 from 26.3-snapshot-4 includes SDL and FreeType 2.15.0.3. The GLFW patch keeps earlier games compatible."
     },
     {
       "match": "d5046f446db390c30012501d11cd9077dfe1e1a7",
@@ -76,21 +75,22 @@
       "equals": "fd17e8d3473d57ff4141a36cbfcfabade5fbb7c5 / # PASS 3.4.2 (2026-07-21 11:45:42+00:00)"
     },
     {
-      "match": "da7051e48ebb1138675d80fcec1f34a730cf7184",
-      "_comment": "#3.4.3 (2026-09-01 11:29:01 UTC) natives: [] Split: true. 26.3-pre-1 variant: the most complete 3.4.3 shape -- it alone carries lwjgl-spng and the natives-windows-x86 classifiers that the later variants drop, and it is a strict superset of both. Published for every version suggesting 3.4.3 so the one group serves the 26.3 release and the earlier pre-releases alike. Since 2026-11-24 Mojang ships lwjgl-freetype 3.4.3-mojang-2.15.0 (a FreeType 2.15.0 security fix) in every 3.4.3 version; its natives-windows-x86 entry has no download. Replaces 241a181f, the same shape with stock lwjgl-freetype 3.4.3.",
-      "equals": "c2405f432a298301d2de6a3c92240acc5a9b9acc / # PASS 3.4.3 (2026-09-01 11:29:01+00:00)"
+      "match": "c7dec4b6c4742715f197d806bab744b59816fb54",
+      "_comment": "#3.4.3 from 26.3-pre-1 includes lwjgl-spng and Windows x86 natives, including FreeType 2.15.0.3."
+    },
+    {
+      "match": "04368d6431f8a22e90284709576b3e555c1ddf12",
+      "_comment": "#3.4.3-mojang from 26.4-pre-3 onward uses Mojang builds of the core and modules with FreeType 2.15.0."
     }
   ],
   "reject": [
     {
-      "match": "820490e4cebf628aa23dbca3e058b225ff6e4c73",
-      "_comment": "#3.4.1 (2026-05-19 15:19:20 UTC) natives: [] Split: true. 26.2-snapshot variant: has the Vulkan modules but the plain core jar; superseded by the 26.2-pre variant.",
-      "equals": "472ee33f7a1294822aa2d617cd6ccdfd92f949a0 / # BAD 3.4.1 (2026-04-07 11:52:43+00:00) vulkan, has significant performance regressions"
+      "match": "f2e23e2e97fe91e00db5b7e62031320236c9f9a0",
+      "_comment": "#3.4.1 (2026-05-19 15:19:20 UTC) natives: [] Split: true. 26.2-snapshot variant: has the Vulkan modules but the plain core jar; superseded by the 26.2-pre variant."
     },
     {
-      "match": "fcf37d03db6ad0b457f9c23a5bfe91f5b96975b2",
-      "_comment": "#3.4.1 (2026-03-24 12:11:04 UTC) natives: [] Split: true. 26.1 variant without the Vulkan modules; superseded by the 26.2-pre variant.",
-      "equals": "1fd0e4d1f0f7c97e8765a69d38225e1f27ee14ef / # BAD 3.4.1 (2026-02-17 12:42:24+00:00) before vulkan"
+      "match": "76441cc7bd180619abe2651a8fadadd0490f1a26",
+      "_comment": "#3.4.1 (2026-03-24 12:11:04 UTC) natives: [] Split: true. 26.1 variant without the Vulkan modules; superseded by the 26.2-pre variant."
     },
     {
       "match": "465d40d8db05f5e04055ddf0582ab143d10e0e9f",
@@ -158,21 +158,18 @@
       "equals": "6442fc475f501fbd0fc4244fd1c38c02d9ebaf7e / # 2.9.0 (2011-03-30 22:00:00+00:00) fine but newer variant available"
     },
     {
-      "match": "87d20523db83ea582e37ca0034647803ff62aa3e",
-      "_comment": "#3.4.1 (2026-06-08 13:04:25 UTC) natives: [] Split: true. 26.2-pre variant: the pre-SDL module set (glfw, no lwjgl-sdl); superseded by the 26.3-snapshot-4 variant, which is published instead with glfw re-added via library-patches so older versions still resolve it.",
-      "equals": "0ab5c885c21dfd8133277e8f557839f5fab35311 / # BAD 3.4.1 (2026-05-26 13:48:31+00:00) no SDL"
+      "match": "46782baddbf5c3c1d375f1e7bee60cebfaeee82f",
+      "_comment": "#3.4.1 (2026-06-08 13:04:25 UTC) natives: [] Split: true. 26.2-pre variant: the pre-SDL module set (glfw, no lwjgl-sdl); superseded by the 26.3-snapshot-4 variant, which is published instead with glfw re-added via library-patches so older versions still resolve it."
     },
     {
       "match": "cc78664ee7ff7d37d41460951bafecbbd5bff125",
-      "_comment": "#3.4.3 (2026-09-15 11:23:02 UTC) natives: [] Split: true. Shared by 26.3-pre-3, 26.3-rc-1/2/3, the 26.3 release, every 26.4 snapshot and 26.4-pre-1: drops lwjgl-spng and the windows-x86 natives. A strict subset of the 26.3-pre-1 variant, which is published instead. Replaces 9d9eb0a0 after Mojang's 2026-11-24 switch to lwjgl-freetype 3.4.3-mojang-2.15.0.",
-      "reason": "no lwjgl-spng; strict subset of the published 26.3-pre-1 variant",
-      "equals": "941b1e03fb28e63748fbcc988b051cee73ee586b / # BAD 3.4.3 (2026-09-08 13:04:44+00:00) no lwjgl-spng"
+      "_comment": "#3.4.3 from 26.3-pre-3 through 26.4-pre-2 uses FreeType 2.15.0 and omits Windows x86 natives and lwjgl-spng.",
+      "reason": "The 26.3-pre-1 group covers more platforms and includes lwjgl-spng."
     },
     {
-      "match": "a54b1e0fc443b77e7d700ae77bff455d4cd3299e",
-      "_comment": "#3.4.3 (2026-09-04 11:54:52 UTC) natives: [] Split: true. Shared by 26.3-snapshot-10 and 26.3-pre-2: drops lwjgl-spng but still carries the windows-x86 natives. Subset of the 26.3-pre-1 variant, which is published instead. Replaces ca87e70e after Mojang's 2026-11-24 switch to lwjgl-freetype 3.4.3-mojang-2.15.0.",
-      "reason": "no lwjgl-spng; subset of the published 26.3-pre-1 variant",
-      "equals": "8ba8287872295c37a70f7fab2a4febd6a98710bc / # BAD 3.4.3 (2026-09-04 11:54:52+00:00) no lwjgl-spng"
+      "match": "73eac9b2aa1d3981bba076cbbf4633363ea62335",
+      "_comment": "#3.4.3 from 26.3-snapshot-10 and 26.3-pre-2 includes Windows x86 natives but lacks lwjgl-spng.",
+      "reason": "no lwjgl-spng; subset of the published 26.3-pre-1 variant"
     },
     {
       "match": "67c4a141f654b3d9cb41adc797dc168a9dccdde3",

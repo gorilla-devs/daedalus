@@ -35,6 +35,9 @@ fn patch_library(
             );
 
             if let Some(override_) = &patch.override_ {
+                if patch.replace_rules && override_.rules.is_some() {
+                    library.rules = None;
+                }
                 library = merge_partial_library(override_.clone(), library);
             }
 
@@ -907,6 +910,9 @@ struct LibraryPatch {
     #[serde(rename = "override")]
     pub override_: Option<PartialLibrary>,
     pub patch_additional_libraries: Option<bool>,
+    // Architecture-specific natives must drop the generic OS allow rule.
+    #[serde(default)]
+    pub replace_rules: bool,
 }
 
 /// Fetches the list of library patches
@@ -977,4 +983,63 @@ pub struct LWJGLVariantConfig {
 async fn get_lwjgl_config() -> Result<LWJGLVariantConfig, anyhow::Error> {
     let config = include_bytes!("../lwjgl-config.json");
     Ok(serde_json::from_slice(config)?)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn arm64_natives_replace_generic_os_rules() {
+        let patches: Vec<LibraryPatch> = serde_json::from_slice(include_bytes!(
+            "../patched-library-patches.json"
+        ))
+        .unwrap();
+
+        for (classifier, generic, arm64) in [
+            ("macos", "osx", "osx-arm64"),
+            ("windows", "windows", "windows-arm64"),
+        ] {
+            let library = serde_json::from_value(json!({
+                "name": format!("org.lwjgl:lwjgl-natives-{classifier}-arm64:3.4.3-mojang"),
+                "rules": [{"action": "allow", "os": {"name": generic}}]
+            }))
+            .unwrap();
+            let patched = patch_library(&patches, library);
+            assert_eq!(
+                json!(patched[0].rules),
+                json!([{"action": "allow", "os": {"name": arm64}}])
+            );
+        }
+    }
+
+    #[test]
+    fn freetype_has_one_native_per_linux_architecture() {
+        let patches: Vec<LibraryPatch> = serde_json::from_slice(include_bytes!(
+            "../patched-library-patches.json"
+        ))
+        .unwrap();
+
+        for version in [
+            "3.4.1-mojang-2.15.0.3",
+            "3.4.2",
+            "3.4.3-mojang-2.15.0",
+            "3.4.3-mojang-2.15.0.3",
+        ] {
+            let library = serde_json::from_value(json!({
+                "name": format!("org.lwjgl:lwjgl-freetype:{version}")
+            }))
+            .unwrap();
+            let patched = patch_library(&patches, library);
+            for arch in ["arm32", "arm64", "riscv64"] {
+                let artifact = format!("lwjgl-freetype-natives-linux-{arch}");
+                assert_eq!(
+                    patched.iter().filter(|l| l.name.artifact == artifact).count(),
+                    1,
+                    "{version} {arch}"
+                );
+            }
+        }
+    }
 }

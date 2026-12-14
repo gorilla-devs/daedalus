@@ -1,13 +1,15 @@
 [
   {
-    "_comment": "Only allow osx-arm64 for existing LWJGL 3.3.2/3.3.3/3.3.6/3.4.1/3.4.2/3.4.3",
+    "_comment": "Only allow osx-arm64 for existing LWJGL 3.3.2/3.3.3/3.3.6/3.4.1/3.4.2/3.4.3/3.4.3-mojang",
     "match": [
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.3.6",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.1",
+      "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.1-mojang-2.15.0.3",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.3-mojang-2.15.0.3",
       "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.3-mojang-2.15.0",
       "org.lwjgl:lwjgl-glfw-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-glfw-natives-macos-arm64:3.3.3",
@@ -19,40 +21,48 @@
       "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.3.6",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.3.6",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.3.6",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-shaderc-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-shaderc-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-shaderc-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-shaderc-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-spng-natives-macos-arm64:3.4.3",
       "org.lwjgl:lwjgl-spvc-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-spvc-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-spvc-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-spvc-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.3.6",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-tinyfd-natives-macos-arm64:3.3.2",
       "org.lwjgl:lwjgl-tinyfd-natives-macos-arm64:3.3.3",
       "org.lwjgl:lwjgl-tinyfd-natives-macos-arm64:3.3.6",
@@ -61,9 +71,11 @@
       "org.lwjgl:lwjgl-vma-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-vma-natives-macos-arm64:3.4.2",
       "org.lwjgl:lwjgl-vma-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-vma-natives-macos-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-vulkan-natives-macos-arm64:3.4.1",
       "org.lwjgl:lwjgl-vulkan-natives-macos-arm64:3.4.2",
-      "org.lwjgl:lwjgl-vulkan-natives-macos-arm64:3.4.3"
+      "org.lwjgl:lwjgl-vulkan-natives-macos-arm64:3.4.3",
+      "org.lwjgl:lwjgl-vulkan-natives-macos-arm64:3.4.3-mojang"
     ],
     "override": {
       "rules": [
@@ -74,17 +86,20 @@
           }
         }
       ]
-    }
+    },
+    "replaceRules": true
   },
   {
-    "_comment": "Only allow windows-arm64 for existing LWJGL 3.3.2/3.3.3/3.3.6/3.4.1/3.4.2/3.4.3",
+    "_comment": "Only allow windows-arm64 for existing LWJGL 3.3.2/3.3.3/3.3.6/3.4.1/3.4.2/3.4.3/3.4.3-mojang",
     "match": [
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.3.6",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.1",
+      "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.1-mojang-2.15.0.3",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.3-mojang-2.15.0.3",
       "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.3-mojang-2.15.0",
       "org.lwjgl:lwjgl-glfw-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-glfw-natives-windows-arm64:3.3.3",
@@ -96,40 +111,48 @@
       "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.3.6",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.3.6",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.3.6",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-shaderc-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-shaderc-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-shaderc-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-shaderc-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-spng-natives-windows-arm64:3.4.3",
       "org.lwjgl:lwjgl-spvc-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-spvc-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-spvc-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-spvc-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.3.6",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.3-mojang",
       "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.3.2",
       "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.3.3",
       "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.3.6",
@@ -137,7 +160,8 @@
       "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.4.2",
       "org.lwjgl:lwjgl-vma-natives-windows-arm64:3.4.1",
       "org.lwjgl:lwjgl-vma-natives-windows-arm64:3.4.2",
-      "org.lwjgl:lwjgl-vma-natives-windows-arm64:3.4.3"
+      "org.lwjgl:lwjgl-vma-natives-windows-arm64:3.4.3",
+      "org.lwjgl:lwjgl-vma-natives-windows-arm64:3.4.3-mojang"
     ],
     "override": {
       "rules": [
@@ -148,7 +172,8 @@
           }
         }
       ]
-    }
+    },
+    "replaceRules": true
   },
   {
     "_comment": "Add missing tinyfd to the broken LWJGL 3.2.2 variant",
@@ -1713,7 +1738,8 @@
           }
         }
       ]
-    }
+    },
+    "replaceRules": true
   },
   {
     "_comment": "Only allow osx-arm64 for existing java-objc-bridge:1.1",
@@ -1751,7 +1777,8 @@
           }
         }
       ]
-    }
+    },
+    "replaceRules": true
   },
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.3.1",
@@ -3590,20 +3617,41 @@
     ]
   },
   {
-    "_comment": "Add linux-arm64 support for LWJGL 3.4.1",
+    "_comment": "Use FreeType 2.15.0 on Linux ARM64 and RISC-V for LWJGL 3.4.1, 3.4.2 and 3.4.3-mojang",
     "match": [
-      "org.lwjgl:lwjgl-freetype:3.4.1"
+      "org.lwjgl:lwjgl-freetype:3.4.1",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+      "org.lwjgl:lwjgl-freetype:3.4.2",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0"
     ],
     "additionalLibraries": [
       {
         "downloads": {
           "artifact": {
-            "sha1": "8f37d0da3386ff602ec54cd06626881895711041",
-            "size": 1309568,
-            "url": "https://build.lwjgl.org/release/3.4.1/bin/lwjgl-freetype/lwjgl-freetype-natives-linux-arm64.jar"
+            "sha1": "ac9b27dac57e6a864ed70ff8a8797f53e0d26135",
+            "size": 1454540,
+            "url": "https://github.com/timoreo22/lwjgl-freetype/releases/download/3.4.3/lwjgl-freetype-3.4.3-mojang-2.15.0-natives-linux-riscv64.jar"
           }
         },
-        "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm64:3.4.1-lwjgl.1",
+        "name": "org.lwjgl:lwjgl-freetype-natives-linux-riscv64:3.4.3-mojang-2.15.0-lwjgl.1",
+        "rules": [
+          {
+            "action": "allow",
+            "os": {
+              "name": "linux-riscv64"
+            }
+          }
+        ]
+      },
+      {
+        "downloads": {
+          "artifact": {
+            "sha1": "6ee495c7bc7b3dad72de528b1bedcfa35e9e6ace",
+            "size": 1341977,
+            "url": "https://github.com/timoreo22/lwjgl-freetype/releases/download/3.4.3/lwjgl-freetype-3.4.3-mojang-2.15.0-natives-linux-arm64.jar"
+          }
+        },
+        "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm64:3.4.3-mojang-2.15.0-lwjgl.1",
         "rules": [
           {
             "action": "allow",
@@ -3879,7 +3927,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.1",
     "match": [
-      "org.lwjgl:lwjgl-freetype:3.4.1"
+      "org.lwjgl:lwjgl-freetype:3.4.1",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3"
     ],
     "additionalLibraries": [
       {
@@ -4157,32 +4206,6 @@
             "action": "allow",
             "os": {
               "name": "linux-arm32"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "_comment": "Add linux-riscv64 support for LWJGL 3.4.1",
-    "match": [
-      "org.lwjgl:lwjgl-freetype:3.4.1"
-    ],
-    "additionalLibraries": [
-      {
-        "downloads": {
-          "artifact": {
-            "sha1": "737708c27a49ba5884ef347565fcb9964e8d85a9",
-            "size": 1249074,
-            "url": "https://build.lwjgl.org/release/3.4.1/bin/lwjgl-freetype/lwjgl-freetype-natives-linux-riscv64.jar"
-          }
-        },
-        "name": "org.lwjgl:lwjgl-freetype-natives-linux-riscv64:3.4.1-lwjgl.1",
-        "rules": [
-          {
-            "action": "allow",
-            "os": {
-              "name": "linux-riscv64"
             }
           }
         ]
@@ -4522,32 +4545,6 @@
             "action": "allow",
             "os": {
               "name": "linux-riscv64"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "_comment": "Add linux-arm64 support for LWJGL 3.4.2",
-    "match": [
-      "org.lwjgl:lwjgl-freetype:3.4.2"
-    ],
-    "additionalLibraries": [
-      {
-        "downloads": {
-          "artifact": {
-            "sha1": "b5fb3db06d1ecb15f54fabda6a4914ae933525ee",
-            "size": 1319451,
-            "url": "https://build.lwjgl.org/release/3.4.2/bin/lwjgl-freetype/lwjgl-freetype-natives-linux-arm64.jar"
-          }
-        },
-        "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm64:3.4.2-lwjgl.1",
-        "rules": [
-          {
-            "action": "allow",
-            "os": {
-              "name": "linux-arm64"
             }
           }
         ]
@@ -5103,32 +5100,6 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.2",
     "match": [
-      "org.lwjgl:lwjgl-freetype:3.4.2"
-    ],
-    "additionalLibraries": [
-      {
-        "downloads": {
-          "artifact": {
-            "sha1": "9ff54d6bc88c303ba8b159e70a3ecdb4b0d2264b",
-            "size": 1420614,
-            "url": "https://build.lwjgl.org/release/3.4.2/bin/lwjgl-freetype/lwjgl-freetype-natives-linux-riscv64.jar"
-          }
-        },
-        "name": "org.lwjgl:lwjgl-freetype-natives-linux-riscv64:3.4.2-lwjgl.1",
-        "rules": [
-          {
-            "action": "allow",
-            "os": {
-              "name": "linux-riscv64"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "_comment": "Add linux-riscv64 support for LWJGL 3.4.2",
-    "match": [
       "org.lwjgl:lwjgl-sdl:3.4.2"
     ],
     "additionalLibraries": [
@@ -5517,7 +5488,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl:3.4.3"
+      "org.lwjgl:lwjgl:3.4.3",
+      "org.lwjgl:lwjgl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5544,6 +5516,7 @@
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
       "org.lwjgl:lwjgl-freetype:3.4.3",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0.3",
       "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0"
     ],
     "additionalLibraries": [
@@ -5570,7 +5543,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-jemalloc:3.4.3"
+      "org.lwjgl:lwjgl-jemalloc:3.4.3",
+      "org.lwjgl:lwjgl-jemalloc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5596,7 +5570,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-openal:3.4.3"
+      "org.lwjgl:lwjgl-openal:3.4.3",
+      "org.lwjgl:lwjgl-openal:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5622,7 +5597,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-opengl:3.4.3"
+      "org.lwjgl:lwjgl-opengl:3.4.3",
+      "org.lwjgl:lwjgl-opengl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5648,7 +5624,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-sdl:3.4.3"
+      "org.lwjgl:lwjgl-sdl:3.4.3",
+      "org.lwjgl:lwjgl-sdl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5674,7 +5651,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-shaderc:3.4.3"
+      "org.lwjgl:lwjgl-shaderc:3.4.3",
+      "org.lwjgl:lwjgl-shaderc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5726,7 +5704,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-spvc:3.4.3"
+      "org.lwjgl:lwjgl-spvc:3.4.3",
+      "org.lwjgl:lwjgl-spvc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5752,7 +5731,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-stb:3.4.3"
+      "org.lwjgl:lwjgl-stb:3.4.3",
+      "org.lwjgl:lwjgl-stb:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5778,7 +5758,8 @@
   {
     "_comment": "Add linux-arm32 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-vma:3.4.3"
+      "org.lwjgl:lwjgl-vma:3.4.3",
+      "org.lwjgl:lwjgl-vma:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5804,7 +5785,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl:3.4.3"
+      "org.lwjgl:lwjgl:3.4.3",
+      "org.lwjgl:lwjgl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5831,7 +5813,7 @@
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
       "org.lwjgl:lwjgl-freetype:3.4.3",
-      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0"
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0.3"
     ],
     "additionalLibraries": [
       {
@@ -5857,7 +5839,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-jemalloc:3.4.3"
+      "org.lwjgl:lwjgl-jemalloc:3.4.3",
+      "org.lwjgl:lwjgl-jemalloc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5883,7 +5866,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-openal:3.4.3"
+      "org.lwjgl:lwjgl-openal:3.4.3",
+      "org.lwjgl:lwjgl-openal:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5909,7 +5893,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-opengl:3.4.3"
+      "org.lwjgl:lwjgl-opengl:3.4.3",
+      "org.lwjgl:lwjgl-opengl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5935,7 +5920,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-sdl:3.4.3"
+      "org.lwjgl:lwjgl-sdl:3.4.3",
+      "org.lwjgl:lwjgl-sdl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -5961,7 +5947,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-shaderc:3.4.3"
+      "org.lwjgl:lwjgl-shaderc:3.4.3",
+      "org.lwjgl:lwjgl-shaderc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6013,7 +6000,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-spvc:3.4.3"
+      "org.lwjgl:lwjgl-spvc:3.4.3",
+      "org.lwjgl:lwjgl-spvc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6039,7 +6027,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-stb:3.4.3"
+      "org.lwjgl:lwjgl-stb:3.4.3",
+      "org.lwjgl:lwjgl-stb:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6065,7 +6054,8 @@
   {
     "_comment": "Add linux-arm64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-vma:3.4.3"
+      "org.lwjgl:lwjgl-vma:3.4.3",
+      "org.lwjgl:lwjgl-vma:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6091,7 +6081,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl:3.4.3"
+      "org.lwjgl:lwjgl:3.4.3",
+      "org.lwjgl:lwjgl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6118,7 +6109,7 @@
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
       "org.lwjgl:lwjgl-freetype:3.4.3",
-      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0"
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0.3"
     ],
     "additionalLibraries": [
       {
@@ -6144,7 +6135,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-jemalloc:3.4.3"
+      "org.lwjgl:lwjgl-jemalloc:3.4.3",
+      "org.lwjgl:lwjgl-jemalloc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6170,7 +6162,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-openal:3.4.3"
+      "org.lwjgl:lwjgl-openal:3.4.3",
+      "org.lwjgl:lwjgl-openal:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6196,7 +6189,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-opengl:3.4.3"
+      "org.lwjgl:lwjgl-opengl:3.4.3",
+      "org.lwjgl:lwjgl-opengl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6222,7 +6216,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-sdl:3.4.3"
+      "org.lwjgl:lwjgl-sdl:3.4.3",
+      "org.lwjgl:lwjgl-sdl:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6248,7 +6243,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-shaderc:3.4.3"
+      "org.lwjgl:lwjgl-shaderc:3.4.3",
+      "org.lwjgl:lwjgl-shaderc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6300,7 +6296,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-spvc:3.4.3"
+      "org.lwjgl:lwjgl-spvc:3.4.3",
+      "org.lwjgl:lwjgl-spvc:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6326,7 +6323,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-stb:3.4.3"
+      "org.lwjgl:lwjgl-stb:3.4.3",
+      "org.lwjgl:lwjgl-stb:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
@@ -6352,7 +6350,8 @@
   {
     "_comment": "Add linux-riscv64 support for LWJGL 3.4.3",
     "match": [
-      "org.lwjgl:lwjgl-vma:3.4.3"
+      "org.lwjgl:lwjgl-vma:3.4.3",
+      "org.lwjgl:lwjgl-vma:3.4.3-mojang"
     ],
     "additionalLibraries": [
       {
